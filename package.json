@@ -5,7 +5,7 @@
   "main": "MMM-ServerStatus.js",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/XBCreepinJesus/MMM-ServerStatus.git"
+    "url": "git+https://github.com/JC-Reno/MMM-ServerStatus.git"
   },
   "keywords": [
     "magicmirror",
@@ -17,9 +17,9 @@
   "author": "CreepinJesus",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/XBCreepinJesus/MMM-ServerStatus/issues"
+    "url": "https://github.com/JC-Reno/MMM-ServerStatus/issues"
   },
-  "homepage": "https://github.com/XBCreepinJesus/MMM-ServerStatus#readme",
+  "homepage": "https://github.com/JC-Reno/MMM-ServerStatus#readme",
   "dependencies": {
     "ping": ">=0.4.0"
   }

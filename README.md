@@ -9,7 +9,7 @@ A module for MagicMirror² to check the up/down status of servers/devices on you
 Install using Git into the modules directory of your MagicMirror installation:
 
 ```bash
-git clone https://github.com/XBCreepinJesus/MMM-ServerStatus.git
+git clone https://github.com/JC-Reno/MMM-ServerStatus.git
 cd MMM-ServerStatus/
 npm install
 ```
