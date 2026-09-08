@@ -5,3 +5,9 @@
 .MMM-ServerStatus .downClass {
 	color: red;
 }
+
+.MMM-ServerStatus .serverNameCell,
+.MMM-ServerStatus .serverStatusCell {
+	font-size: 28px;
+	line-height: 28px;
+}
